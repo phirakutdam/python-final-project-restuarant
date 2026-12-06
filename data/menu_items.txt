@@ -1,0 +1,3 @@
+Pizza|5.0
+Burger|4.0
+Tacco|3.0

@@ -1,0 +1,15 @@
+# Python cache files (recreated automatically)
+__pycache__/
+*.pyc
+
+# Temporary file written while saving an order status change
+data/*.tmp
+
+# Saved cart (temporary, per terminal)
+data/cart.txt
+
+# Receipts and CSV reports (generated)
+output/
+
+# Wrong-try counts for the login lockout
+data/login_attempts.txt
